@@ -1,12 +1,20 @@
-
-# Environment Variables & Secrets (Wajib diabaikan oleh Git)
+# Environment Variables & Secrets
 .env
 .env.local
 .env.*.local
 
-# Compiled Class & IDE Files
+# Java Compiled Files
 *.class
+
+# Build Directories
 target/
 build/
+out/
+
+# IDE Files
 .idea/
 .vscode/
+
+# Operating System Files
+.DS_Store
+Thumbs.db
